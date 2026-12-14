@@ -11,6 +11,15 @@ The original is proprietary, so this is a clean-room rebuild on a public demo ap
 
 Part of my [QA & SDET portfolio](https://github.com/Mcube333/portfolio), alongside the [Playwright](https://github.com/Mcube333/playwright-java-showcase), [k6](https://github.com/Mcube333/k6-performance-showcase) and [analytics validator](https://github.com/Mcube333/analytics-event-validator) projects.
 
+<p align="center">
+  <a href="#what-it-covers">Coverage</a> ·
+  <a href="#design-decisions">Design Decisions</a> ·
+  <a href="#project-structure">Structure</a> ·
+  <a href="#running-locally">Run Locally</a> ·
+  <a href="#running-on-lambdatest">LambdaTest</a> ·
+  <a href="#ci">CI</a>
+</p>
+
 ## What it covers
 
 | Area | Tests |
